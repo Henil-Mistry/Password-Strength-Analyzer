@@ -1,0 +1,37 @@
+CONCEPT REFERENCES
+
+Authentication (OWASP Authentication Cheat Sheet)
+https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+
+Brute-Force Attacks (OWASP)
+https://owasp.org/www-community/controls/Blocking_Brute_Force_Attacks
+
+Credential Stuffing (OWASP)
+https://owasp.org/www-community/attacks/Credential_stuffing
+
+Password Storage & Key Derivation Functions (OWASP Password Storage Cheat Sheet)
+https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+
+NIST Digital Identity Guidelines (SP 800-63B)
+https://pages.nist.gov/800-63-4/sp800-63b.html
+
+
+CASE STUDY REFERENCES
+
+GitHub Brute-Force Attack (The Hacker News)
+https://thehackernews.com/2013/11/github-accounts-compromised-in-massive.html
+
+Washington County Dictionary Attack (StateScoop)
+https://statescoop.com/washington-county-arkansas-dictionary-attack-blocked/
+
+Disney+ Credential Stuffing Attack (WIRED)
+https://www.wired.com/story/disney-plus-hacks-credential-stuffing/
+
+LastPass Security Incident (Official LastPass Blog)
+https://blog.lastpass.com/posts/notice-of-recent-security-incident
+
+LastPass Security Incident Update (Official LastPass Blog)
+https://blog.lastpass.com/posts/security-incident-update-recommended-actions
+
+Google Security Keys Case Study (FIDO Alliance)
+https://fidoalliance.org/google-case-study/

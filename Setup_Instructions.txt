@@ -1,0 +1,8 @@
+Prerequisites
+-Ensure Node.js (including npm) is installed on your system.
+
+First-Time Setup
+-Open Command Prompt in the project directory and run "npm install"
+
+Running the Application
+-Double-click run.bat.

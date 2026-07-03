@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🔐 Password Strength Analyzer</h1>
+
+    <p><strong>Password Guidelines</strong></p>
+
+    <ul>
+        <li>Minimum 8 characters (10+ recommended)</li>
+        <li>At least 2 uppercase letters</li>
+        <li>At least 2 lowercase letters</li>
+        <li>At least 2 numbers</li>
+        <li>At least 2 special characters</li>
+        <li>Avoid repeated characters and common sequences</li>
+    </ul>
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter your password">
+
+    <label>
+        <input type="checkbox" id="showPassword">
+        Show Password
+    </label>
+
+    <br><br>
+
+    <button id="analyzeBtn">
+        Analyze Password
+    </button>
+
+</div>
+
+<!-- Result Modal -->
+
+<div id="modal" class="modal">
+
+    <div class="modal-content">
+
+        <span id="closeModal" class="close">&times;</span>
+
+        <h2>Analysis Report</h2>
+
+        <p><strong>Entered Password:</strong> <span id="enteredPassword">-</span></p>
+
+        <p><strong>Security Score:</strong> <span id="score">-</span></p>
+
+        <p><strong>Password Strength:</strong> <span id="strength">-</span></p>
+
+        <p><strong>Estimated Complexity:</strong> <span id="complexity">-</span></p>
+
+        <p><strong>Estimated Crack Time:</strong> <span id="crackTime">-</span></p>
+
+        <h3>Improvement Suggestions</h3>
+
+        <ul id="suggestions"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
